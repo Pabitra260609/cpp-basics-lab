@@ -7,6 +7,9 @@ learning programming fundamentals.
 
 1. Hello Profile
 2. Rectangle and Swap
+3. Even odd and sign
+4. simple calculator
+5. sum and digits
 
 ## Language
 
